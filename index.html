@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+    /* Reset e configurações globais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Times New Roman', Georgia, serif;
+    line-height: 1.6;
+    color: #000000;
+    background: #ffffff;
+    padding: 30px 20px;
+}
+
+/* Container principal */
+body > * {
+    max-width: 900px;
+    margin: 0 auto;
+    background: #ffffff;
+}
+
+/* Títulos */
+h1 {
+    color: #000000;
+    font-size: 2em;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #000000;
+    text-align: center;
+    font-weight: bold;
+}
+
+h2 {
+    color: #000000;
+    font-size: 1.5em;
+    margin: 30px 0 15px 0;
+    padding-bottom: 5px;
+    border-bottom: 1px solid #cccccc;
+    font-weight: bold;
+}
+
+h2:first-of-type {
+    margin-top: 0;
+}
+
+/* Lista de tópicos */
+ul {
+    list-style: none;
+    margin: 20px 0;
+    padding: 0;
+    border: 1px solid #dddddd;
+    background: #fafafa;
+}
+
+ul li {
+    padding: 8px 15px;
+    border-bottom: 1px solid #dddddd;
+    color: #000000;
+}
+
+ul li:last-child {
+    border-bottom: none;
+}
+
+/* Tags mark */
+mark {
+    background: #f0f0f0;
+    color: #000000;
+    font-weight: bold;
+    padding: 2px 5px;
+    font-family: monospace;
+}
+
+/* Parágrafos */
+p {
+    background: #ffffff;
+    padding: 15px;
+    margin: 20px 0;
+    border: 1px solid #dddddd;
+    text-align: justify;
+}
+
+/* Primeiro parágrafo após h2 */
+h2 + p {
+    margin-top: 10px;
+}
+
+/* Estilização dos marks dentro dos parágrafos */
+p mark {
+    background: #e0e0e0;
+    padding: 2px 8px;
+    margin-right: 5px;
+    font-weight: bold;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    body {
+        padding: 20px 15px;
+    }
+    
+    h1 {
+        font-size: 1.6em;
+    }
+    
+    h2 {
+        font-size: 1.3em;
+    }
+    
+    p {
+        padding: 12px;
+    }
+    
+    ul li {
+        font-size: 0.9em;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 15px 10px;
+    }
+    
+    h1 {
+        font-size: 1.4em;
+    }
+    
+    h2 {
+        font-size: 1.2em;
+    }
+    
+    p {
+        font-size: 0.9em;
+        padding: 10px;
+    }
+}
+
+/* Impressão - otimizado para imprimir */
+@media print {
+    body {
+        background: white;
+        padding: 0;
+        margin: 0;
+    }
+    
+    h1, h2, p, ul {
+        page-break-inside: avoid;
+    }
+    
+    p {
+        border: none;
+        padding: 0;
+        margin: 10px 0;
+    }
+    
+    ul {
+        border: none;
+        background: none;
+    }
+    
+    ul li {
+        border: none;
+        padding: 2px 0;
+    }
+    
+    mark {
+        background: none;
+        font-weight: bold;
+    }
+}
+
+/* Links (caso tenha) */
+a {
+    color: #000000;
+    text-decoration: underline;
+}
+
+a:hover {
+    text-decoration: none;
+}
+
+/* Correção do typo no HTML (il deveria ser li) */
+ul li {
+    display: block;
+}
+
+/* Simplificando a visualização */
+hr {
+    border: none;
+    border-top: 1px solid #dddddd;
+    margin: 20px 0;
+}
+</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabalho de Geografia</title>
+</head>
+<body>
+
+    <center>
+     <h1>Trabalho de Resolução de Problema com Organizações</h1>
+
+    <h2>Tópicos</h2>
+
+     <ul>
+        <il>-<mark>Saúde</mark>/Levi</il>
+        <br>
+        <il>-<mark>Educação</mark> e <mark>Cultura</mark>/Jesus</il>
+        <br>
+        <il>-<mark>econômia</mark>/Enzo</il>
+        <br>
+        <il>-<mark>Meio ambiente</mark>/Arthur</il>
+        <br>
+    </ul>
+
+    <h2>Situações Que Foram Propostas</h2>
+
+    <p><mark>Saúde:</mark> um novo surto de doença se espalha em países africanos.</p>
+
+    <p><mark>Educação e cultura:</mark> um patrimônio histórico está em risco de destruição.</p>
+
+    <p><mark>Economia:</mark> uma região da América Latina enfrenta crise alimentar.</p>
+
+    <p><mark>Meio ambiente:</mark> a Floresta Amazônica sofre com desmatamento ilegal.</p>
+
+    <h2>Resulução das Situações</h2>
+
+    <p><mark>Saúde:</mark>Na questão da saúde, com um surto
+     de doença se espalhando em países africanos,
+     quem lideraria seria a Organização Mundial da Saúde (OMS).
+     Ela organizaria equipes médicas, ajudaria a
+     identificar a doença, distribuir vacinas e orientar os países 
+     sobre como conter o surto. Além disso, poderia trabalhar junto 
+     com o Fundo das Nações Unidas para a Infância (UNICEF), que focaria em proteger crianças, levando 
+     atendimento médico e informação para as comunidades mais 
+     vulneráveis.</p>
+
+    <p><mark>Educação e Cultura:</mark>Já no caso de um patrimônio
+         histórico em risco, entra a Organização das Nações Unidas para a Educação, a Ciência e a Cultura (UNESCO). Essa organização
+         atua na preservação da cultura e da história. Ela poderia
+         enviar especialistas, financiar a restauração e até
+         pressionar governos para proteger o local, garantindo
+         que aquele patrimônio não seja destruído. Também dá pra citar o Conselho Internacional de Monumentos e Sítios (ICOMOS), que trabalha diretamente com a preservação de patrimônios históricos.</p>
+
+
+    <p><mark>econômia</mark>Se a situação for uma crise alimentar
+         na América Latina, quem se destacaria seria o Programa
+         Mundial de Alimentos (PMA). Ele distribuiria comida
+         para a população afetada e ajudaria a organizar sistemas
+         de abastecimento. Junto disso, a Organização das
+         Nações Unidas para a Alimentação e a Agricultura (FAO)
+         poderia atuar ensinando técnicas agrícolas mais
+         eficientes para recuperar a produção de alimentos. Além do Programa Mundial de Alimentos e da Organização das Nações Unidas para a Alimentação e a Agricultura, tem o Fundo Monetário Internacional (FMI), que ajuda países em crise financeira, e o Banco Interamericano de Desenvolvimento, que foca especialmente na América Latina, investindo em projetos de desenvolvimento.</p>
+
+    <p><mark>Meio ambiente:</mark>Agora, no problema ambiental,
+         com o desmatamento ilegal na Floresta Amazônica, a ação
+         envolveria várias frentes. O Programa das Nações Unidas
+         para o Meio Ambiente (PNUMA) ajudaria a criar políticas
+         de preservação e monitoramento, enquanto a própria ONU
+         pressionaria governos a fiscalizar melhor e punir crimes
+         ambientais. Também poderiam apoiar projetos sustentáveis
+         para as populações locais, reduzindo a necessidade de
+         desmatamento. Além do Programa das Nações Unidas para o Meio Ambiente, temos organizações como o Greenpeace, que atua denunciando crimes ambientais e pressionando governos, e o Fundo Mundial para a Natureza (WWF), que desenvolve projetos de preservação da natureza e dos animais.</p>
+
+
+
+</center>
+</body>
+</html>
